@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pooja Vinod Gupta</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <meta
+      name="description"
+      content="Pooja Gupta - Java Full Stack Developer Portfolio showcasing projects, skills, and experience"
+    />
+    <meta
+      name="keywords"
+      content="Java Developer, Full Stack Developer, Web Development, JavaScript, SQL, MongoDB"
+    />
+    <meta name="author" content="Pooja Gupta" />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+      <div class="loading-content">
+        <div class="loading-animation">
+          <div class="loading-circle"></div>
+          <div class="loading-circle"></div>
+          <div class="loading-circle"></div>
+        </div>
+        <h2 class="loading-text">Loading Portfolio...</h2>
+      </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="nav-header">
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="nav-logo">
+            <h2 class="logo-text">POOJA</h2>
+          </div>
+
+          <!-- Theme Controls -->
+          <div class="theme-controls">
+            <button
+              class="theme-toggle"
+              id="themeToggle"
+              aria-label="Toggle dark/light theme"
+            >
+              <span class="sun-icon"><i class="fas fa-sun"></i></span>
+              <span class="moon-icon"><i class="fas fa-moon"></i></span>
+            </button>
+            <button
+              class="color-scheme-toggle"
+              id="colorSchemeToggle"
+              aria-label="Change color scheme"
+            >
+              <i class="fas fa-palette"></i>
+            </button>
+          </div>
+
+          <!-- Navigation Menu -->
+          <ul class="nav-menu" id="navMenu">
+            <li class="nav-item">
+              <a href="#home" class="nav-link active" data-section="home">
+                <span class="nav-icon"><i class="fas fa-home"></i></span>
+                <span class="nav-text">Home</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#about" class="nav-link" data-section="about">
+                <span class="nav-icon"><i class="fas fa-user"></i></span>
+                <span class="nav-text">About</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#projects" class="nav-link" data-section="projects">
+                <span class="nav-icon"><i class="fas fa-laptop-code"></i></span>
+                <span class="nav-text">Projects</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#education" class="nav-link" data-section="education">
+                <span class="nav-icon"
+                  ><i class="fas fa-graduation-cap"></i
+                ></span>
+                <span class="nav-text">Education</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#contact" class="nav-link" data-section="contact">
+                <span class="nav-icon"><i class="fas fa-envelope"></i></span>
+                <span class="nav-text">Contact</span>
+              </a>
+            </li>
+          </ul>
+
+          <!-- Mobile Menu Toggle -->
+          <div class="mobile-menu-toggle" id="mobileMenuToggle">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Home Section -->
+      <section class="section home-section active" id="home">
+        <div class="animated-background">
+          <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+            <div class="shape shape-6"></div>
+          </div>
+          <div class="gradient-overlay"></div>
+        </div>
+
+        <div class="home-content">
+          <div class="hero-text">
+            <h1 class="hero-title">
+              <span class="title-line">Hi, I'm</span>
+              <span class="name-highlight">Pooja Gupta</span>
+            </h1>
+            <h2 class="hero-subtitle">
+              <span class="typing-text" id="typingText"></span>
+              <span class="cursor">|</span>
+            </h2>
+            <p class="hero-description">
+              Passionate Java Full Stack Developer with expertise in modern web
+              technologies, databases, and creating innovative solutions.
+              Currently advancing my skills through comprehensive full-stack
+              development training.
+            </p>
+
+            <div class="hero-buttons">
+              <button
+                class="btn btn-primary"
+                onclick="scrollToSection('projects')"
+              >
+                <span class="btn-text">View My Work</span>
+                <span class="btn-icon"><i class="fas fa-rocket"></i></span>
+              </button>
+              <button
+                class="btn btn-secondary"
+                onclick="scrollToSection('contact')"
+              >
+                <span class="btn-text">Get In Touch</span>
+                <span class="btn-icon"><i class="fas fa-comments"></i></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-image">
+  <div class="image-container">
+    <div class="profile-frame">
+      <div class="profile-image">
+        <img src="./pooja farewell pic2.jpg" alt="Pooja Vinod Gupta" class="profile-photo" />
+      </div>
+      <div class="floating-icons">
+        <div class="tech-icon tech-icon-1">☕</div>
+        <div class="tech-icon tech-icon-2">🌐</div>
+        <div class="tech-icon tech-icon-3">💾</div>
+        <div class="tech-icon tech-icon-4">⚛️</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+        <!-- <div class="scroll-indicator">
+          <div class="scroll-mouse">
+            <div class="scroll-wheel"></div>
+          </div>
+          <p class="scroll-text">Scroll down to explore</p>
+        </div> -->
+      </section>
+
+      <!-- About Section -->
+      <section class="section about-section" id="about">
+        <div class="section-background">
+          <div class="background-pattern"></div>
+        </div>
+
+        <div class="container">
+          <div class="section-header">
+            <span class="section-number">01</span>
+            <h2 class="section-title">About Me</h2>
+            <div class="title-underline"></div>
+          </div>
+
+          <div class="about-content">
+            <div class="about-text">
+              <div class="text-block">
+                <h3 class="block-title">Professional Profile</h3>
+                <p class="block-description">
+                  I am a dedicated Java Full Stack Developer student with a
+                  comprehensive foundation in programming, web development, and
+                  database management. My journey in technology is driven by
+                  curiosity and a passion for creating efficient, scalable
+                  solutions.
+                </p>
+              </div>
+
+              <div class="text-block">
+                <h3 class="block-title">My Approach</h3>
+                <p class="block-description">
+                  I believe in continuous learning and staying updated with the
+                  latest technologies. My approach combines technical expertise
+                  with creative problem-solving to deliver exceptional results.
+                  I thrive in collaborative environments and enjoy tackling
+                  complex challenges.
+                </p>
+              </div>
+
+              <div class="personal-interests">
+                <h3 class="block-title">Beyond Code</h3>
+                <div class="interests-grid">
+                  <div class="interest-item">
+                    <span class="interest-icon">✈️</span>
+                    <span class="interest-text">Traveling</span>
+                  </div>
+                  <div class="interest-item">
+                    <span class="interest-icon">📚</span>
+                    <span class="interest-text">Reading Books</span>
+                  </div>
+                  <div class="interest-item">
+                    <span class="interest-icon">🎨</span>
+                    <span class="interest-text">Sketching</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Soft Skills moved here, below Beyond Code -->
+              <div class="soft-skills" style="margin-top: 2rem">
+                <h3 class="skills-title">Soft Skills</h3>
+                <div class="soft-skills-grid">
+                  <div class="soft-skill-item">
+                    <div class="soft-skill-icon">
+                      <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h4 class="soft-skill-name">Organization</h4>
+                    <p class="soft-skill-desc">
+                      Systematic approach to project management and code
+                      structure
+                    </p>
+                  </div>
+                  <div class="soft-skill-item">
+                    <div class="soft-skill-icon">
+                      <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <h4 class="soft-skill-name">Problem Solving</h4>
+                    <p class="soft-skill-desc">
+                      Analytical thinking and creative solution development
+                    </p>
+                  </div>
+                  <div class="soft-skill-item">
+                    <div class="soft-skill-icon">
+                      <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h4 class="soft-skill-name">Adaptability</h4>
+                    <p class="soft-skill-desc">
+                      Quick adjustment to new technologies and methodologies
+                    </p>
+                  </div>
+                  <div class="soft-skill-item">
+                    <div class="soft-skill-icon">
+                      <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                    <h4 class="soft-skill-name">Detail Orientation</h4>
+                    <p class="soft-skill-desc">
+                      Meticulous attention to detail in all aspects of work
+                    </p>
+                  </div>
+                  <div class="soft-skill-item">
+                    <div class="soft-skill-icon">
+                      <i class="fa-regular fa-clock"></i>
+                    </div>
+                    <h4 class="soft-skill-name">Time Management</h4>
+                    <p class="soft-skill-desc">
+                      Effective prioritization and scheduling of tasks
+                    </p>
+                  </div>
+                  <div class="soft-skill-item">
+                    <div class="soft-skill-icon">
+                      <i class="fas fa-bolt"></i>
+                    </div>
+                    <h4 class="soft-skill-name">Quick Learning</h4>
+                    <p class="soft-skill-desc">
+                      Rapid acquisition of new skills and technologies
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="skills-section">
+              <div class="technical-skills">
+                <h3 class="skills-title">Technical Skills</h3>
+                <div class="skills-grid">
+                  <div class="skill-category">
+                    <h4 class="category-title">Programming Languages</h4>
+                    <div class="skill-items">
+                      <div class="skill-item">
+                        <span class="skill-name">Core Java</span>
+                        <div class="skill-bar">
+                          <div class="skill-progress" data-width="95"></div>
+                        </div>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-name">C Programming</span>
+                        <div class="skill-bar">
+                          <div class="skill-progress" data-width="85"></div>
+                        </div>
+                      </div>
+                      
+                    </div>
+                  </div>
+
+                  <div class="skill-category">
+                    <h4 class="category-title">Web Technologies</h4>
+                    <div class="skill-items">
+                      <div class="skill-item">
+                        <span class="skill-name">HTML/CSS</span>
+                        <div class="skill-bar">
+                          <div class="skill-progress" data-width="80"></div>
+                        </div>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-name">JavaScript</span>
+                        <div class="skill-bar">
+                          <div class="skill-progress" data-width="60"></div>
+                        </div>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-name">AngularJS</span>
+                        <div class="skill-bar">
+                          <div class="skill-progress" data-width="75"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="skill-category">
+                    <h4 class="category-title">Databases</h4>
+                    <div class="skill-items">
+                      <div class="skill-item">
+                        <span class="skill-name">SQL</span>
+                        <div class="skill-bar">
+                          <div class="skill-progress" data-width="85"></div>
+                        </div>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-name">MongoDB</span>
+                        <div class="skill-bar">
+                          <div class="skill-progress" data-width="80"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="skill-category">
+                    <h4 class="category-title">Frameworks & Tools</h4>
+                    <div class="skill-items">
+                      <div class="skill-item">
+                        <span class="skill-name">JDBC</span>
+                        <div class="skill-bar">
+                          <div class="skill-progress" data-width="90"></div>
+                        </div>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-name">Servlet</span>
+                        <div class="skill-bar">
+                          <div class="skill-progress" data-width="85"></div>
+                        </div>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-name">JSP</span>
+                        <div class="skill-bar">
+                          <div class="skill-progress" data-width="80"></div>
+                        </div>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-name">Hibernate</span>
+                        <div class="skill-bar">
+                          <div class="skill-progress" data-width="75"></div>
+                        </div>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-name">Spring</span>
+                        <div class="skill-bar">
+                          <div class="skill-progress" data-width="75"></div>
+                        </div>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-name">Spring Boot</span>
+                        <div class="skill-bar">
+                          <div class="skill-progress" data-width="75"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="section projects-section" id="projects">
+        <div class="section-background">
+          <div class="projects-pattern"></div>
+        </div>
+
+        <div class="container">
+          <div class="section-header">
+            <span class="section-number">02</span>
+            <h2 class="section-title">My Projects</h2>
+            <div class="title-underline"></div>
+            <p class="section-subtitle">
+              Showcase of my technical skills through innovative applications
+              and solutions
+            </p>
+          </div>
+
+          <div class="projects-filter">
+            <button class="filter-btn active" data-filter="all">
+              All Projects
+            </button>
+            <button class="filter-btn" data-filter="web">
+              Web Applications
+            </button>
+            <button class="filter-btn" data-filter="java">Java Projects</button>
+            <button class="filter-btn" data-filter="frontend">Frontend</button>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Virtual Remembrance Project -->
+            <div class="project-card" data-category="web java">
+              <div class="project-image">
+                <div class="image-placeholder">
+                  <div class="project-icon">🕯️</div>
+                </div>
+                <div class="project-overlay">
+                  <button
+                    class="project-btn view-details"
+                    data-project="virtual-remembrance"
+                  >
+                    View Details
+                  </button>
+                  <button class="project-btn view-demo">Live Demo</button>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3 class="project-title">Virtual Remembrance</h3>
+                <p class="project-description">
+                  A compassionate digital memorial platform that allows families
+                  and friends to create lasting tributes for their loved ones,
+                  featuring multimedia galleries, guest books, and memory
+                  sharing capabilities.
+                </p>
+                <div class="project-tech-stack">
+                  <span class="tech-tag">NextJs</span>
+                  <span class="tech-tag">Appwrite</span>
+                  <span class="tech-tag">HTML/CSS</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">React</span>
+                </div>
+                <div class="project-features">
+                  <div class="feature-item">✓ User Authentication System</div>
+                  <div class="feature-item">✓ Multimedia Memorial Creation</div>
+                  <div class="feature-item">✓ Guest Book Functionality</div>
+                  <div class="feature-item">✓ Responsive Design</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quiz Web Page Project -->
+            <div class="project-card" data-category="web frontend">
+              <div class="project-image">
+                <div class="image-placeholder">
+                  <div class="project-icon">🧠</div>
+                </div>
+                <div class="project-overlay">
+                  <button
+                    class="project-btn view-details"
+                    data-project="quiz-app"
+                  >
+                    View Details
+                  </button>
+                  <button class="project-btn view-demo">Live Demo</button>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3 class="project-title">Interactive Quiz Application</h3>
+                <p class="project-description">
+                  An engaging web-based quiz platform with multiple categories,
+                  real-time scoring, progress tracking, and detailed result
+                  analysis. Features smooth animations and responsive design for
+                  optimal user experience.
+                </p>
+                <div class="project-tech-stack">
+                  <span class="tech-tag">HTML5</span>
+                  <span class="tech-tag">CSS3</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">Local Storage</span>
+                  <span class="tech-tag">JSON</span>
+                </div>
+                <div class="project-features">
+                  <div class="feature-item">✓ Multiple Quiz Categories</div>
+                  <div class="feature-item">✓ Timer Functionality</div>
+                  <div class="feature-item">✓ Score Tracking</div>
+                  <div class="feature-item">✓ Results Analytics</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Weather Application Project -->
+            <div class="project-card" data-category="web frontend">
+              <div class="project-image">
+                <div class="image-placeholder">
+                  <div class="project-icon">🌤️</div>
+                </div>
+                <div class="project-overlay">
+                  <button
+                    class="project-btn view-details"
+                    data-project="weather-app"
+                  >
+                    View Details
+                  </button>
+                  <button class="project-btn view-demo">Live Demo</button>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3 class="project-title">Dynamic Weather Application</h3>
+                <p class="project-description">
+                  A comprehensive weather forecasting application that provides
+                  real-time weather information, 7-day forecasts, and
+                  location-based weather data with beautiful, intuitive
+                  interface design.
+                </p>
+                <div class="project-tech-stack">
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">Weather API</span>
+                  <span class="tech-tag">HTML/CSS</span>
+                  <span class="tech-tag">Geolocation</span>
+                  <span class="tech-tag">Chart.js</span>
+                </div>
+                <div class="project-features">
+                  <div class="feature-item">✓ Real-time Weather Data</div>
+                  <div class="feature-item">✓ Location Detection</div>
+                  <div class="feature-item">✓ 7-day Forecast</div>
+                  <div class="feature-item">✓ Weather Charts</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Additional Portfolio Projects -->
+            <div class="project-card" data-category="java">
+              <div class="project-image">
+                <div class="image-placeholder">
+                  <div class="project-icon">📊</div>
+                </div>
+                <div class="project-overlay">
+                  <button
+                    class="project-btn view-details"
+                    data-project="student-management"
+                  >
+                    View Details
+                  </button>
+                  <button class="project-btn view-demo">Live Demo</button>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3 class="project-title">Student Management System</h3>
+                <p class="project-description">
+                  A comprehensive Java-based application for managing student
+                  records, grades, attendance, and academic progress with
+                  database integration and reporting capabilities.
+                </p>
+                <div class="project-tech-stack">
+                  <span class="tech-tag">Java</span>
+                  <span class="tech-tag">Hibernate</span>
+                  <span class="tech-tag">MySQL</span>
+                  <span class="tech-tag">Swing GUI</span>
+                  <span class="tech-tag">JDBC</span>
+                </div>
+                <div class="project-features">
+                  <div class="feature-item">✓ CRUD Operations</div>
+                  <div class="feature-item">✓ Database Integration</div>
+                  <div class="feature-item">✓ Report Generation</div>
+                  <div class="feature-item">✓ Search & Filter</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Details Modal -->
+        <div class="project-modal" id="projectModal">
+          <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-header">
+              <h3 class="modal-title" id="modalTitle"></h3>
+              <div class="modal-tech-stack" id="modalTechStack"></div>
+            </div>
+            <div class="modal-body">
+              <div class="modal-image" id="modalImage"></div>
+              <div class="modal-text">
+                <p class="modal-description" id="modalDescription"></p>
+                <div class="modal-features" id="modalFeatures"></div>
+                <div class="modal-challenges" id="modalChallenges"></div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button class="modal-btn btn-primary">View Live Demo</button>
+              <button class="modal-btn btn-secondary">View Source Code</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section class="section education-section" id="education">
+        <div class="section-background">
+          <div class="education-pattern"></div>
+        </div>
+
+        <div class="container">
+          <div class="section-header">
+            <span class="section-number">03</span>
+            <h2 class="section-title">Education & Certifications</h2>
+            <div class="title-underline"></div>
+            <p class="section-subtitle">
+              My academic journey and professional certifications in technology
+            </p>
+          </div>
+
+          <div class="education-content">
+            <!-- Education Timeline -->
+            <div class="education-timeline">
+              <h3 class="timeline-title">Academic Background</h3>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-marker"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-date">2020 - 2024</div>
+                    <h4 class="timeline-title-item">Bachelor's Degree</h4>
+                    <h5 class="timeline-institution">
+                      University/College Name
+                    </h5>
+                    <p class="timeline-description">
+                      Computer Science Engineering with focus on software
+                      development, data structures, algorithms, and modern
+                      programming practices. Maintained excellent academic
+                      performance throughout the program.
+                    </p>
+                    <div class="timeline-achievements">
+                      <span class="achievement">CGPA: 8.5/10</span>
+                      <span class="achievement">Dean's List</span>
+                      <span class="achievement">Programming Club Member</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="timeline-marker"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-date">2018 - 2020</div>
+                    <h4 class="timeline-title-item">
+                      Higher Secondary Education
+                    </h4>
+                    <h5 class="timeline-institution">School/College Name</h5>
+                    <p class="timeline-description">
+                      Science stream with Mathematics, Physics, and Chemistry.
+                      Strong foundation in analytical thinking and
+                      problem-solving skills.
+                    </p>
+                    <div class="timeline-achievements">
+                      <span class="achievement">Percentage: 85%</span>
+                      <span class="achievement"
+                        >Science Olympiad Participant</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="timeline-marker"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-date">2024 - Present</div>
+                    <h4 class="timeline-title-item">
+                      Java Full Stack Development
+                    </h4>
+                    <h5 class="timeline-institution">
+                      Professional Training Institute
+                    </h5>
+                    <p class="timeline-description">
+                      Comprehensive training program covering advanced Java
+                      concepts, Spring framework, web technologies, database
+                      management, and modern development practices.
+                    </p>
+                    <div class="timeline-achievements">
+                      <span class="achievement">In Progress</span>
+                      <span class="achievement">Hands-on Projects</span>
+                      <span class="achievement">Industry Exposure</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certifications Grid -->
+            <div class="certifications-section">
+              <h3 class="certifications-title">Professional Certifications</h3>
+              <div class="certifications-grid">
+                <div class="certification-card">
+                  <div class="cert-icon">
+                    <div class="cert-badge">HTML</div>
+                  </div>
+                  <div class="cert-content">
+                    <h4 class="cert-title">Frontend Development</h4>
+                    <p class="cert-issuer">HTML & CSS Certification</p>
+                    <p class="cert-description">
+                      Comprehensive certification covering modern HTML5 and CSS3
+                      techniques, responsive design principles, and best
+                      practices for web development.
+                    </p>
+                    <div class="cert-skills">
+                      <span class="cert-skill">HTML5</span>
+                      <span class="cert-skill">CSS3</span>
+                      <span class="cert-skill">Responsive Design</span>
+                      <span class="cert-skill">Web Standards</span>
+                    </div>
+                    <div class="cert-date">Completed: 2023</div>
+                  </div>
+                </div>
+
+                <div class="certification-card">
+                  <div class="cert-icon">
+                    <div class="cert-badge">JAVA</div>
+                  </div>
+                  <div class="cert-content">
+                    <h4 class="cert-title">Java Full Stack Development</h4>
+                    <p class="cert-issuer">Professional Training Program</p>
+                    <p class="cert-description">
+                      Ongoing comprehensive training program covering Core Java,
+                      Advanced Java concepts, Spring framework, database
+                      integration, and full-stack development practices.
+                    </p>
+                    <div class="cert-skills">
+                      <span class="cert-skill">Core Java</span>
+                      <span class="cert-skill">Advanced Java</span>
+                      <span class="cert-skill">JDBC</span>
+                      <span class="cert-skill">Hibernate</span>
+                      <span class="cert-skill">Spring Framework</span>
+                    </div>
+                    <div class="cert-date">In Progress: 2024-2025</div>
+                  </div>
+                </div>
+
+                <div class="certification-card">
+                  <div class="cert-icon">
+                    <div class="cert-badge">WEB</div>
+                  </div>
+                  <div class="cert-content">
+                    <h4 class="cert-title">Web Development Fundamentals</h4>
+                    <p class="cert-issuer">Technology Training Institute</p>
+                    <p class="cert-description">
+                      Foundation certification covering web development
+                      principles, client-server architecture, database
+                      connectivity, and modern web application development.
+                    </p>
+                    <div class="cert-skills">
+                      <span class="cert-skill">JavaScript</span>
+                      <span class="cert-skill">DOM Manipulation</span>
+                      <span class="cert-skill">AJAX</span>
+                      <span class="cert-skill">REST APIs</span>
+                    </div>
+                    <div class="cert-date">Completed: 2023</div>
+                  </div>
+                </div>
+
+                <div class="certification-card">
+                  <div class="cert-icon">
+                    <div class="cert-badge">DB</div>
+                  </div>
+                  <div class="cert-content">
+                    <h4 class="cert-title">Database Management</h4>
+                    <p class="cert-issuer">Technical Skills Certification</p>
+                    <p class="cert-description">
+                      Specialized certification focusing on SQL database design,
+                      query optimization, NoSQL databases, and data modeling for
+                      web applications.
+                    </p>
+                    <div class="cert-skills">
+                      <span class="cert-skill">SQL</span>
+                      <span class="cert-skill">MySQL</span>
+                      <span class="cert-skill">MongoDB</span>
+                      <span class="cert-skill">Database Design</span>
+                    </div>
+                    <div class="cert-date">Completed: 2024</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Skills Progress Section -->
+            <div class="learning-progress">
+              <h3 class="progress-title">Current Learning Journey</h3>
+              <div class="progress-grid">
+                <div class="progress-item">
+                  <div class="progress-info">
+                    <h4 class="progress-subject">
+                      Java Full Stack Development
+                    </h4>
+                    <span class="progress-percentage">75%</span>
+                  </div>
+                  <div class="progress-bar-container">
+                    <div class="progress-bar" data-progress="75"></div>
+                  </div>
+                  <p class="progress-description">
+                    Advanced topics in Spring Boot, microservices, and
+                    deployment strategies
+                  </p>
+                </div>
+
+                <div class="progress-item">
+                  <div class="progress-info">
+                    <h4 class="progress-subject">Database Optimization</h4>
+                    <span class="progress-percentage">80%</span>
+                  </div>
+                  <div class="progress-bar-container">
+                    <div class="progress-bar" data-progress="80"></div>
+                  </div>
+                  <p class="progress-description">
+                    Advanced SQL queries, indexing, and performance tuning
+                    techniques
+                  </p>
+                </div>
+
+                <div class="progress-item">
+                  <div class="progress-info">
+                    <h4 class="progress-subject">
+                      Modern JavaScript Frameworks
+                    </h4>
+                    <span class="progress-percentage">65%</span>
+                  </div>
+                  <div class="progress-bar-container">
+                    <div class="progress-bar" data-progress="65"></div>
+                  </div>
+                  <p class="progress-description">
+                    React, Angular, and Vue.js for modern web application
+                    development
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="section contact-section" id="contact">
+        <div class="section-background">
+          <div class="contact-pattern"></div>
+        </div>
+
+        <div class="container">
+          <div class="section-header">
+            <span class="section-number">04</span>
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="title-underline"></div>
+            <p class="section-subtitle">
+              Let's connect and discuss opportunities, collaborations, or just
+              have a tech chat!
+            </p>
+          </div>
+
+          <div class="contact-content">
+            <div class="contact-info">
+              <div class="contact-intro">
+                <h3 class="intro-title">Let's Start a Conversation</h3>
+                <p class="intro-text">
+                  I'm always excited to connect with fellow developers,
+                  potential employers, and anyone interested in technology.
+                  Whether you have a project idea, job opportunity, or just want
+                  to network, I'd love to hear from you!
+                </p>
+              </div>
+
+              <div class="contact-methods">
+                <div class="contact-method">
+                  <div class="method-icon">
+                    <span class="icon"><i class="fas fa-envelope"></i></span>
+                  </div>
+                  <div class="method-info">
+                    <h4 class="method-title">Email</h4>
+                    <p class="method-detail">gupta.poojaa031@email.com</p>
+                    <span class="method-note">Best for detailed inquiries</span>
+                  </div>
+                </div>
+
+                <div class="contact-method">
+                  <div class="method-icon">
+                    <span class="icon"><i class="fas fa-phone"></i></span>
+                  </div>
+                  <div class="method-info">
+                    <h4 class="method-title">Phone</h4>
+                    <p class="method-detail">+91 72087 33730 </p>
+                    <span class="method-note">Available Mon-Fri, 10AM-6PM</span>
+                  </div>
+                </div>
+
+                <div class="contact-method">
+                  <div class="method-icon">
+                    <span class="icon"
+                      ><i class="fas fa-map-marker-alt"></i
+                    ></span>
+                  </div>
+                  <div class="method-info">
+                    <h4 class="method-title">Location</h4>
+                    <p class="method-detail">Mumbai, Maharashtra, India</p>
+                    <span class="method-note"
+                      >Open to remote opportunities</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <div class="social-links">
+                <h4 class="social-title">Connect With Me</h4>
+                <div class="social-icons">
+                  <a
+                    href="https://www.linkedin.com/in/pooja-gupta-675487245/"
+                    class="social-link linkedin"
+                    aria-label="LinkedIn Profile"
+                  >
+                    <span class="social-icon"
+                      ><i class="fab fa-linkedin"></i
+                    ></span>
+                    <span class="social-text">LinkedIn</span>
+                  </a>
+                  <a
+                    href="https://github.com/poojavgupta"
+                    class="social-link github"
+                    aria-label="GitHub Profile"
+                  >
+                    <span class="social-icon"
+                      ><i class="fab fa-github"></i
+                    ></span>
+                    <span class="social-text">GitHub</span>
+                  </a>
+                  <a
+                    href="https://x.com/home"
+                    class="social-link twitter"
+                    aria-label="Twitter Profile"
+                  >
+                    <span class="social-icon"
+                      ><i class="fab fa-twitter"></i
+                    ></span>
+                    <span class="social-text">Twitter</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-form-container">
+              <form class="contact-form" id="contactForm">
+                <div class="form-header">
+                  <h3 class="form-title">Send Me a Message</h3>
+                  <p class="form-subtitle">
+                    Fill out the form below and I'll get back to you soon!
+                  </p>
+                </div>
+
+                <div class="form-group">
+                  <label for="name" class="form-label">Full Name *</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    class="form-input"
+                    required
+                  />
+                  <span class="form-error" id="nameError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email" class="form-label">Email Address *</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-input"
+                    required
+                  />
+                  <span class="form-error" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="subject" class="form-label">Subject *</label>
+                  <select
+                    id="subject"
+                    name="subject"
+                    class="form-input form-select"
+                    required
+                  >
+                    <option value="">Select a subject</option>
+                    <option value="job">Job Opportunity</option>
+                    <option value="project">Project Collaboration</option>
+                    <option value="freelance">Freelance Work</option>
+                    <option value="networking">Networking</option>
+                    <option value="other">Other</option>
+                  </select>
+                  <span class="form-error" id="subjectError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="message" class="form-label">Message *</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    class="form-input form-textarea"
+                    rows="5"
+                    required
+                    placeholder="Tell me about your project, opportunity, or just say hello!"
+                  ></textarea>
+                  <span class="form-error" id="messageError"></span>
+                </div>
+
+                <button type="submit" class="form-submit-btn" id="submitBtn">
+                  <span class="btn-text">Send Message</span>
+                  <span class="btn-loading" style="display: none">
+                    <span class="loading-spinner"></span>
+                    Sending...
+                  </span>
+                </button>
+
+                <div
+                  class="form-success"
+                  id="formSuccess"
+                  style="display: none"
+                >
+                  <span class="success-icon">✅</span>
+                  <span class="success-text"
+                    >Message sent successfully! I'll get back to you soon.</span
+                  >
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-text">
+            <p>&copy; 2025 Pooja Vinod Gupta. All rights reserved.</p>
+            <p>Crafted with ❤️ and lots of ☕</p>
+          </div>
+          <div class="footer-links">
+            <a href="#home" class="footer-link">Back to Top</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
